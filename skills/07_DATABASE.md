@@ -1,8 +1,15 @@
 # 07 — Database
 
-**Purpose:** Identity strategy, Supabase PostgreSQL conventions, and migration/snapshot versioning rules.
+**Purpose:** Identity strategy, unified Neon PostgreSQL conventions (with Supabase portability), and migration/snapshot versioning rules.
 
-**Confidence note:** verified against `CSci 135 - 02 LT2 Software Planning and Analysis.pdf` (Procedure 6) and `kyubi-api/AGENTS.md` on 2026-11-17. `db-schema/v1.0.0.sql` is not yet generated. The code wins (see 16).
+**Confidence note:** verified against `kyubi-specs/db-schema/v1.0.0.sql`, `kyubi-specs/db-design-choices.md`, and `kyubi-specs/business-logic-v1.1.md` on 2026-11-17. The code wins (see 16).
+
+## Engine & Neon <-> Supabase Portability
+
+- **Primary Database:** Unified **Neon Serverless PostgreSQL** shared by `kyubi-android` (Expo) and `kyubi-web` (Next.js) via `kyubi-api` (Node.js).
+- **Migration Readiness (Neon <-> Supabase):**
+  1. Keep `kyubi-specs/db-schema/v*.sql` strictly **pure, vendor-neutral PostgreSQL DDL** (no Neon-only extensions or Supabase `auth.*` schema foreign keys). *Miss →* `pg_dump`/DDL replay fails when switching providers.
+  2. Connect exclusively via standard `DATABASE_URL` in `kyubi-api`; never couple `kyubi-android` or `kyubi-web` directly to provider-specific client SDKs. *Miss →* switching between Neon and Supabase requires rewriting client data layers.
 
 ## Identity Strategy
 
