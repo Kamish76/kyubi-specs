@@ -1,6 +1,6 @@
 # Business Logic (v1.1)
 
-> Development of an Android-based Offline-First Proximity Alert and Micro-Discovery Widget Game using Expo, Node.js, and Supabase for Local Commuters and Communities
+> Development of an Android-based Offline-First Proximity Alert and Micro-Discovery Widget Game using Expo, Next.js, Node.js, and Neon PostgreSQL for Local Commuters and Communities
 
 - Allowed Platforms: Android
 
@@ -10,7 +10,7 @@
 - Project Code Name: `Kyubi`
 - Project Short Code: `QB`
 - Short Description: An offline-first mobile proximity alert and micro-discovery widget game where communities pin and verify expiring local updates without user tracking.
-- Long Description: Kyubi (`QB`) is a lightweight, offline-first mobile application (Android & iOS via Expo, paired with a Node.js API, Supabase PostgreSQL backend, and a web compliance/moderation portal) that replaces noisy group-chat scrolling with a glanceable home-screen widget and offline proximity alerts. Users drop time-limited, zone-snapped pings across practical categories (road/commute checkpoints and floods, pop-up food/service availability, and local utility outages). Whenever a device has internet, active nearby pings are cached in local SQLite (`*_uuid` keys). In the background, OS-native cell/Wi-Fi geofencing (`GeofencingClient` / `CLLocationManager`, ~1–2% battery/day) evaluates proximity strictly on-device—never uploading per-user movement trails—and fires offline-capable local notifications and widget updates with 1-tap `Legit` or `Gone` verification. Independent confirmations award personal, non-convertible XP to the original pinger, unlocking personal Scout ranks and widget cosmetics.
+- Long Description: Kyubi (`QB`) is a lightweight, offline-first mobile application (Android & iOS via Expo, paired with a Node.js API, a unified Neon PostgreSQL backend, and a Next.js web compliance/moderation portal) that replaces noisy group-chat scrolling with a glanceable home-screen widget and offline proximity alerts. Users drop time-limited, zone-snapped pings across practical categories (road/commute checkpoints and floods, pop-up food/service availability, and local utility outages). Whenever a device has internet, active nearby pings are cached in local SQLite (`*_uuid` keys). In the background, OS-native cell/Wi-Fi geofencing (`GeofencingClient` / `CLLocationManager`, ~1–2% battery/day) evaluates proximity strictly on-device—never uploading per-user movement trails—and fires offline-capable local notifications and widget updates with 1-tap `Legit` or `Gone` verification. Independent confirmations award personal, non-convertible XP to the original pinger, unlocking personal Scout ranks and widget cosmetics.
 
 ## User Levels
 
@@ -52,5 +52,6 @@
 
 ## Notes
 - Mobile client (`kyubi-android`) targets Android & iOS via Expo Development Builds (`expo-location` geofencing + `expo-sqlite` + home-screen widget); `W` is set to `Android` per course title rules.
-- `kyubi-api` mediates all client-to-Supabase communication to enforce privacy, deduplication, aggregation thresholds, and rate limits server-side.
-- `kyubi-web` serves the regulatory compliance, consent/privacy policy, public aggregated pulse view, and Moderator/Admin console.
+- `kyubi-api` (Node.js) mediates all client-to-PostgreSQL communication against a unified **Neon PostgreSQL** database shared with `kyubi-web` (Next.js) to enforce privacy, deduplication, aggregation thresholds, and rate limits server-side.
+- **Neon <-> Supabase Portability:** All schemas (`kyubi-specs/db-schema/v*.sql`) use pure, vendor-neutral PostgreSQL DDL and standard `DATABASE_URL` connections in `kyubi-api` (no Neon-only SQL extensions or client-side Supabase SDK lock-in), keeping migration between Neon and Supabase seamless if needed.
+- `kyubi-web` (Next.js) serves the regulatory compliance, consent/privacy policy, public aggregated pulse view, and Moderator/Admin console.
