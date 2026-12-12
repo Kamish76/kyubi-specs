@@ -2,7 +2,7 @@
 
 **Purpose:** Step-by-step recipes for common multi-repo tasks in the `Kyubi` workspace.
 
-**Confidence note:** verified against `AGENTS.md` and `kyubi-specs/git-guidelines.md` on 2026-11-17. The code wins (see 16).
+**Confidence note:** verified against `AGENTS.md` and `kyubi-specs/development/git-guidelines.md` on 2026-11-17. The code wins (see 16).
 
 ## Recipe 1 — Atomic Multi-Repo Commit & Push
 

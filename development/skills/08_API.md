@@ -8,5 +8,5 @@
 
 No routes exist yet. Populate this document as soon as `kyubi-api` is scaffolded:
 - Document the standard JSON response envelope.
-- List every route with its auth level (aligned with `kyubi-specs/business-logic-v1.x.md` User Levels A–E).
+- List every route with its auth level (aligned with `kyubi-specs/analysis/business-logic-v1.x.md` User Levels A–E).
 - Enforce `*_uuid` in all request/response payloads (`07_DATABASE.md`).

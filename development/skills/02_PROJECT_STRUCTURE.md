@@ -12,10 +12,13 @@ Kyubi/                          # Parent agentic workspace (not pushed as a sing
 ├── handoff.md                  # Skills generation & maintenance contract
 ├── kyubi-specs/                # Specifications repo (Kamish76/kyubi-specs)
 │   ├── AGENTS.md
-│   ├── business-logic-v1.0.md  # Requirements draft (followed by v1.1-proposed.md, v1.1.md)
-│   ├── git-guidelines.md       # Commit & versioning standard for Kyubi (QB)
-│   ├── sense-making.md         # Environmental scanning prompt
-│   └── skills/                 # Living engineering docs (00_INDEX.md .. 16_ENGINEERING_PRINCIPLES.md)
+│   ├── planning/               # sense-making.md, sense-making.csv, MVP scope
+│   ├── analysis/               # business-logic-v*.md, use cases, requirements
+│   ├── design/                 # db-design-choices.md, db-schema/v*.sql, architecture
+│   ├── development/            # git-guidelines.md, skills/ (00_INDEX.md .. 16_ENGINEERING_PRINCIPLES.md)
+│   ├── deployment/             # Environments, secrets, versioning, release rules
+│   ├── testing/                # Test cases, scripts, traceability audits
+│   └── maintenance/            # Handoff guides, product glossary
 ├── kyubi-web/                  # Web front-end repo (Kamish76/kyubi-web)
 │   └── AGENTS.md
 ├── kyubi-api/                  # Back-end API repo (Kamish76/kyubi-api)
@@ -26,5 +29,5 @@ Kyubi/                          # Parent agentic workspace (not pushed as a sing
 
 ## Placement Rules
 
-- Put requirements (`business-logic-v*.md`), `planning/sense-making.csv`, `db-design-choices.md`, `db-schema/v*.sql`, and `skills/*.md` strictly in `kyubi-specs/`. *Miss →* specs drift from the single source of truth across repos.
+- Put requirements (`analysis/business-logic-v*.md`), `planning/sense-making.md`, `planning/sense-making.csv`, `design/db-design-choices.md`, `design/db-schema/v*.sql`, `development/git-guidelines.md`, and `development/skills/*.md` strictly in `kyubi-specs/`. *Miss →* specs drift from the single source of truth across repos.
 - Keep `code-name` lowercase kebab-case (`kyubi`) and short code uppercase (`QB`) in all repo names, scopes, and tags.

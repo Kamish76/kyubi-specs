@@ -2,7 +2,7 @@
 
 **Purpose:** High-level system model, repository ownership boundaries, and Architecture Decision Records (ADRs) for `Kyubi` (`QB`).
 
-**Confidence note:** verified against `AGENTS.md`, `kyubi-*/AGENTS.md`, and `kyubi-specs/git-guidelines.md` on 2026-11-17. Application code does not exist yet (greenfield). The code wins (see 16).
+**Confidence note:** verified against `AGENTS.md`, `kyubi-*/AGENTS.md`, and `kyubi-specs/development/git-guidelines.md` on 2026-11-17. Application code does not exist yet (greenfield). The code wins (see 16).
 
 ## System Model
 
@@ -12,7 +12,7 @@
 
 | Repository | Prefix | Owns | Must NOT Own |
 |---|---|---|---|
-| `kyubi-specs` | `SQB` | Business logic, environmental scanning, DB schema (`db-schema/`), git/versioning guidelines, skills docs | Runtime application code or secrets |
+| `kyubi-specs` | `SQB` | Business logic, environmental scanning, DB schema (`design/db-schema/`), git/versioning guidelines, skills docs | Runtime application code or secrets |
 | `kyubi-api` | `BQB` | Backend API mediating between Supabase PostgreSQL and web/Android clients | Direct UI rendering |
 | `kyubi-web` | `WQB` | Front-end web application and regulatory compliance UI | Direct DB credentials or bypassing `kyubi-api` |
 | `kyubi-android` | `AQB` | Native/mobile Android application | Direct DB credentials or bypassing `kyubi-api` |

@@ -2,14 +2,14 @@
 
 **Purpose:** Coding, documentation, and commit message standards across all four `Kyubi` repositories.
 
-**Confidence note:** verified against `kyubi-specs/git-guidelines.md` and `handoff.md` on 2026-11-17. Language-specific linters are not yet configured (no source code exists yet). The code wins (see 16).
+**Confidence note:** verified against `kyubi-specs/development/git-guidelines.md` and `handoff.md` on 2026-11-17. Language-specific linters are not yet configured (no source code exists yet). The code wins (see 16).
 
 ## Comment & Documentation Philosophy
 
 - Comment **why**, not **what**: explain the invariant, constraint, or failure prevented.
 - Keep docs concise and concrete: name exact file paths, table names, and commands.
 
-## Commit Message Standard (from `kyubi-specs/git-guidelines.md`)
+## Commit Message Standard (from `kyubi-specs/development/git-guidelines.md`)
 
 - **Required first line:** `scope: Imperative summary`
   - Imperative mood, sentence case, no trailing period, **≤ 50 characters**. *Miss →* truncated logs and rejected/non-compliant history.

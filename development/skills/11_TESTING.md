@@ -2,7 +2,7 @@
 
 **Purpose:** Testing responsibilities by branch stage and current test coverage.
 
-**Confidence note:** verified against `kyubi-specs/git-guidelines.md` on 2026-11-17. No test suites exist yet (greenfield). The code wins (see 16).
+**Confidence note:** verified against `kyubi-specs/development/git-guidelines.md` on 2026-11-17. No test suites exist yet (greenfield). The code wins (see 16).
 
 ## Stage Responsibilities
 

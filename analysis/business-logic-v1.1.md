@@ -53,5 +53,5 @@
 ## Notes
 - Mobile client (`kyubi-android`) targets Android & iOS via Expo Development Builds (`expo-location` geofencing + `expo-sqlite` + home-screen widget); `W` is set to `Android` per course title rules.
 - `kyubi-api` (Node.js) mediates all client-to-PostgreSQL communication against a unified **Neon PostgreSQL** database shared with `kyubi-web` (Next.js) to enforce privacy, deduplication, aggregation thresholds, and rate limits server-side.
-- **Neon <-> Supabase Portability:** All schemas (`kyubi-specs/db-schema/v*.sql`) use pure, vendor-neutral PostgreSQL DDL and standard `DATABASE_URL` connections in `kyubi-api` (no Neon-only SQL extensions or client-side Supabase SDK lock-in), keeping migration between Neon and Supabase seamless if needed.
+- **Neon <-> Supabase Portability:** All schemas (`kyubi-specs/design/db-schema/v*.sql`) use pure, vendor-neutral PostgreSQL DDL and standard `DATABASE_URL` connections in `kyubi-api` (no Neon-only SQL extensions or client-side Supabase SDK lock-in), keeping migration between Neon and Supabase seamless if needed.
 - `kyubi-web` (Next.js) serves the regulatory compliance, consent/privacy policy, public aggregated pulse view, and Moderator/Admin console.
