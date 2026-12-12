@@ -347,7 +347,7 @@ CREATE INDEX IF NOT EXISTS idx_note_workspace ON note (workspace_uuid);
 - **When a new change column is added, backfill it from `created_at`,** so existing rows read as
   clean instead of being pushed all over again.
 
-### Schema File Versioning (`kyubi-specs/db-schema/`)
+### Schema File Versioning (`kyubi-specs/design/db-schema/`)
 
 - **Baseline MVP:** `v1.0.0.sql`
 - **Forward migrations:** bump the patch version (`v1.0.0 --> v1.0.1 --> v1.0.2`, and so on) whenever a developer or AI agent adds or alters tables/columns.

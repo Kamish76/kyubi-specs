@@ -2,11 +2,11 @@
 
 **Purpose:** Threat model, authentication, privacy-by-design layers, and secret-handling rules for `Kyubi`.
 
-**Confidence note:** verified against `kyubi-specs/business-logic-v1.0.md` and `CSci 135 - 02 LT2 Software Planning and Analysis.pdf` on 2026-11-17. The code wins (see 16).
+**Confidence note:** verified against `kyubi-specs/analysis/business-logic-v1.0.md` and `CSci 135 - 02 LT2 Software Planning and Analysis.pdf` on 2026-11-17. The code wins (see 16).
 
 ## Required Solution Layers
 
-1. **Authentication:** Google Sign-In integration (from `business-logic-v1.0.md`).
+1. **Authentication:** Google Sign-In integration (from `analysis/business-logic-v1.0.md`).
 2. **Privacy by Design & Data Privacy Act Compliance:**
    - Location protection (no raw/exact user coordinates exposed unnecessarily).
    - Retention limits on user-contributed content.

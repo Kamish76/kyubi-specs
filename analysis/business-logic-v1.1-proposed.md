@@ -50,4 +50,4 @@
 
 ---
 
-*Next step: Tell me which revisions above (1–4) you want to keep, modify, or drop, and I will finalize `kyubi-specs/business-logic-v1.1.md` and atomically push across repos.*
+*Next step: Tell me which revisions above (1–4) you want to keep, modify, or drop, and I will finalize `kyubi-specs/analysis/business-logic-v1.1.md` and atomically push across repos.*

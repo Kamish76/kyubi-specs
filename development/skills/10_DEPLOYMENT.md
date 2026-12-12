@@ -2,7 +2,7 @@
 
 **Purpose:** Maturity-based branching, promotion gates, and weekly release tagging across `Kyubi` repos.
 
-**Confidence note:** verified against `kyubi-specs/git-guidelines.md` on 2026-11-17. The code wins (see 16).
+**Confidence note:** verified against `kyubi-specs/development/git-guidelines.md` on 2026-11-17. The code wins (see 16).
 
 ## Branching & Promotion
 
